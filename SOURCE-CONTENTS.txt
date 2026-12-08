@@ -1,4 +1,4 @@
-Deadlock Spectator HUD 0.7.10 public source.
+Deadlock Spectator HUD 0.7.11 public source.
 
 Included: project source for the game HUD, Windows manager, replay and live parsers, and build tools. Automated regression tests, compatibility identifiers, display-name mappings, and third-party license notices are also included.
 

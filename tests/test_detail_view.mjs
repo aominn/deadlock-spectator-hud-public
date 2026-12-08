@@ -20,7 +20,7 @@ c.renderCards(p,q,101,true,false);assert(!c.card(p,0).visible);assert.equal(q.qu
 const css=fs.readFileSync(new URL('../mod-src/debug-override.css',import.meta.url),'utf8');const marker='/* Build comparison is separate';const rosterRule='.spec_mode .SpecRosterTeamHeaders #TeamsContainer, .spec_mode.SpecRosterTeamHeaders #TeamsContainer {padding-top: 74px;}';const cameraRule='.spec_mode CitadelHudTopBarPlayer .SpectatorImage {visibility: collapse;}';
 assert(css.includes(rosterRule));
 assert(css.includes(cameraRule));
-const old=css.slice(0,css.indexOf(marker)).replace(/\r\n/g,'\n').replace(rosterRule+'\n','').replace(cameraRule+'\n','');assert.equal(crypto.createHash('sha256').update(old.replace(/\r\n/g,'\n').trimEnd()).digest('hex'),'675104f44ae7fd3b4565745a9244bd706449779df4affd5fdad6b54e0c5d05fc','approved normal CSS is unchanged after newline normalization');
+const old=css.slice(0,css.indexOf(marker)).replace(/\r\n/g,'\n').replace(rosterRule+'\n','').replace(cameraRule+'\n','');assert.equal(crypto.createHash('sha256').update(old.replace(/\r\n/g,'\n').trimEnd()).digest('hex'),'67d5f383b17f59c8bdfaeddd2273f7d68d9c3df123c4d9584b0dcbbe824924a8','approved normal CSS is unchanged after newline normalization');
 const detailCss=css.slice(css.indexOf(marker),css.indexOf('/* Keep the center group')).replace(/\/\*[\s\S]*?\*\//g,'');for(const rule of detailCss.split('}'))if(rule.includes('{'))assert(rule.split('{')[0].trim().startsWith('.spec_mode .SpecBuildDetailsOpen '));
 console.log('PASS native detail mode distinction;12playercomparison only;mode restore;scale1/2;pending geometry hides without discarding notifications;queue/expiry preserved;normal layout SHA unchanged;detail CSS scoped');
 
@@ -41,4 +41,4 @@ const events=[],sched=[];Object.assign(c,{leftBadge:{},spec:()=>true,detailPrevi
 
 const mainTick=source.indexOf('function tick(){try{if(!spec())');assert(mainTick>=0);assert(source.indexOf('function detailWatch(')<mainTick);assert.equal((source.match(/\$\.Schedule\(1,detailWatch\);/g)||[]).length,1);console.log('PASS single top-level detail watcher;no repeated watcher registration on menu ticks');
 
-assert(!source.includes("objectiveBox.visible=false;var detailTimer"));assert(source.includes('summary(now);teamRejuvenatorCounts'));console.log('PASS objectives continue through detail mode;native replacement timer not duplicated');
+assert(!source.includes("objectiveBox.visible=false;var detailTimer"));assert(source.includes('advantage(now);summary(now);purchases(now,baseline);'));console.log('PASS objectives continue through detail mode;native replacement timer not duplicated');

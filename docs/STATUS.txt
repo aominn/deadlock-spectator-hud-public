@@ -1,9 +1,10 @@
-Version 0.7.10 / Windows 10–11 x64 / Japanese and English
+Version 0.7.11 / Windows 10–11 x64 / Japanese and English
 
-The overview, tournament header, Rejuvenator counts, minimap timers, statistics panels, drawing, replay controls and manager screenshots show HUD 0.7.10. Some smaller feature examples show HUD 0.6.0. See the photo provenance at https://github.com/aominn/deadlock-spectator-hud-public/blob/v0.7.10/docs/images/README.txt.
+The overview and the Rejuvenator and Rift examples show the verified 0.7.11 HUD layout. Other feature examples show earlier versions as documented in docs/images/README.txt.
 The 0.6.32 test candidate uses the full-width spectator header by default, with an optional BO3/BO5 score. The match clock and team net worth keep their positions across those settings. Documentation photographs retain their recorded versions.
 
 Verification records
+- HUD 0.7.11: Japanese replays at 720p, 1080p, 1440p and 2160p and an English replay at 1080p on Deadlock build 6897 showed readable Rejuvenator charges and countdown through the Rift capture result. An English live match joined in progress showed charges gained, spent and removed when exhausted. Build 6899 passed setup and the native UI compatibility check and generated the same HUD package as build 6897. The 6899 check did not run a match.
 - Performance trial for 0.7.10, Deadlock build 6864. A 25-minute FHD borderless replay recorded 91.3 FPS average and 20.01 ms at the 99th percentile for game frame time. The same replay with 0.7.9 recorded 85.7 FPS and 32.34 ms. This is one match on the development PC. Short runs with the panels open had similar results to runs with them closed. The unmodified game still had lower frame times in the short comparison.
 - 0.7.0 / Deadlock build 6864: actual 16:9 replay checks at 1280x720 (Window) and 1920x1080, 2560x1440 and 3840x2160 (Borderless Window). Checked the team header and bans, objective timers, replays and the damage and Soul Lead panels. At 4K, F8 drawing worked and strokes remained after Esc; F8 resumed drawing and then hid the toolbar.
 - Manager settings were checked on a 4K display at 150% and 200% Windows scaling. The shortcut fields now fit full key combinations at both scales. The English settings save applied edits from separate tabs together.

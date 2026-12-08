@@ -62,11 +62,19 @@ def add_spectator_menu(data):
  insert(b'</CitadelHudEscapeMenu>',menu_items)
  return data
 
+def anchor_rift_meter(data):
+ meter=b'<Citadel_Hud_Koth id="KothCashInMeter" />'
+ if data.count(meter)!=1:raise ValueError('Unexpected Rift meter structure')
+ anchor=(b'<Panel id="SpecRiftMeterAnchor" hittest="false" '
+         b'style="width: 320px; height: fit-children; horizontal-align: center; overflow: noclip;">')
+ return data.replace(meter,anchor+meter+b'</Panel>')
+
 files={'panorama/styles/'+name+'.vcss_c':body for name,body in entries}
 for path,fn,src in [('panorama/layout/citadel_hud_top_bar.vxml_c',layout,'citadel_hud_top_bar.xml'),('panorama/scripts/spectator_probe.vjs_c',script,'spectator_probe.js'),('panorama/layout/citadel_hud_hero_shop.vxml_c',layout,'citadel_hud_hero_shop.xml'),('panorama/layout/hud_escape_menu.vxml_c',layout,'hud_escape_menu.xml'),('panorama/scripts/drawing_fps_menu.vjs_c',script,'drawing_fps_menu.js')]:
  data=(r/src).read_bytes()
  if src=='spectator_probe.js':data=b''.join((r/name).read_bytes() for name in ['asset-map.js','identity-data.js','locale.js'])+data
  if src=='hud_escape_menu.xml':data=add_spectator_menu(data)
+ if src=='citadel_hud_top_bar.xml':data=anchor_rift_meter(data)
  body=fn('panorama/'+('layout/' if src.endswith('.xml') else 'scripts/')+src,data)
  files[path]=body;target=r/'compiled'/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(body)
  proof.append(dict(source=src,compiled_sha256=hashlib.sha256(body).hexdigest(),method='reviewed local writer; primary MIT format reference'))

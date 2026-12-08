@@ -1,5 +1,5 @@
 Deadlock Spectator HUD — Windows10/11 x64
-非公式HUD・Windows用配布版 0.7.10
+非公式HUD・Windows用配布版 0.7.11
 https://github.com/aominn/deadlock-spectator-hud-public/releases
 
 Windows10/11 x64、Steam、Deadlockが必要です。配布ZIPには実行環境が含まれます。

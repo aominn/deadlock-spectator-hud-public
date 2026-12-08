@@ -5,7 +5,7 @@ The authored portions are licensed under MIT; see LICENSE. This grant does not r
 
 Component / version / terms / original notices
 
-Deadlock Spectator HUD (authored portions) / 0.7.0 / MIT
+Deadlock Spectator HUD (authored portions) / MIT
   LICENSE
 Modlock-derived code / attributed source portions / MIT
   licenses/Modlock-LICENSE.txt

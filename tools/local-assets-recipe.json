@@ -2031,7 +2031,7 @@
     },
     "a65f561cf070265ec458": {
       "asset": "panorama/styles/citadel_hud_top_bar.vcss_c",
-      "sha256": "dd5efcf08c8a060df37103aa9e37b5736671c2b69c03fe930a13b30aeccd43aa",
+      "sha256": "d15fac60b4ddeb3b7cb6ab68eb20d8d2eb4864010fc5aca9054da86154fa7183",
       "mode": "raw",
       "key": "a65f561cf070265ec458"
     },
@@ -2055,10 +2055,10 @@
     },
     "e298589b17fc0fac992e": {
       "asset": "panorama/layout/citadel_hud_top_bar.vxml_c",
-      "sha256": "a9c4fbc4314535ce9c4c30c215cf4d1f390383ed10a0de4d0d6b63bfd43f63b0",
+      "sha256": "df42e70c1eac5a72f5875f86dc4d24c4322340d04674522377be9cf9e1b56da9",
       "mode": "text",
       "key": "e298589b17fc0fac992e",
-      "decoded_sha256": "763f1cf601cda4cafbbc1e6ecc57a7b9dcdadc9a283d3f37c5734b451bdc7f61"
+      "decoded_sha256": "3c8cc3b045c24296c61cd88460987974f92cb4e5dc1f42f60026be699235946e"
     },
     "6ad620b01c5fad78e4e9": {
       "asset": "panorama/layout/citadel_hud_hero_shop.vxml_c",
@@ -3612,7 +3612,7 @@
       "destination": "mod-src/native-base/citadel_hud_top_bar.vcss_c",
       "resource": "a65f561cf070265ec458",
       "action": "raw",
-      "expected_sha256": "dd5efcf08c8a060df37103aa9e37b5736671c2b69c03fe930a13b30aeccd43aa"
+      "expected_sha256": "d15fac60b4ddeb3b7cb6ab68eb20d8d2eb4864010fc5aca9054da86154fa7183"
     },
     {
       "destination": "mod-src/native-base/citadel_mods_purchased_panel.vcss_c",
@@ -3718,11 +3718,11 @@
         {
           "copy": [
             389,
-            3464
+            3654
           ]
         }
       ],
-      "expected_sha256": "bca3d80150246a94870d714c71fe8ce13418e4d41bbd251b36147cc7fd44887d"
+      "expected_sha256": "81c4a34c59ce13b34ca7632bbc7c0dd94210cf0c34cd9fd1c4ccb52e0d515343"
     },
     {
       "destination": "mod-src/citadel_hud_hero_shop.xml",
@@ -4917,14 +4917,14 @@
     "engine/effect-catalog.json": "ee12d0fbf61c28f14f0cc79fa440171705328c45543802cc2e773e0e4c401bd6",
     "mod-src/asset-map.js": "932d4dc961c32232ad29ee3a39e646ed0ad027b602dd76a1828472945ae1d6d5",
     "mod-src/bonus-override.css": "3f206e8366bcc95ba58fc8537ee4e0306a4542e7dc90d62fc94de300720e19a2",
-    "mod-src/debug-override.css": "84734daf0ba10f279c3acb5b2b51e7213901c6c80f9c60fdc956cc1a9f7efb32",
+    "mod-src/debug-override.css": "df1f90438af41f38a30765533257d766c7b6e17a40e6e96414792413cb5795bd",
     "mod-src/detail-ability-override.css": "609495e622a1c7e33069e17c6514116a4b241133fa9ad6bf0cc4fed8389a9739",
     "mod-src/detail-inventory-override.css": "cdc9f8e9ca72d9f26f7b0987034b606febc8dff2ab5ae189e71208de6b98b413",
     "mod-src/feed-override.css": "08e738960acc1057408828ed356e37321a03c124592b05d9de47e3bea41e1c80",
     "mod-src/panorama_writer.py": "fb06bdb6c458373fe0118fc08f42c6ab9512181b26051b372c7fd697559a396e",
-    "mod-src/spectator_probe.js": "e961e2e59a758b12893874847c9f8945097e286fc49006d9b58f2878cf413a8a",
+    "mod-src/spectator_probe.js": "f541cc3bb179fbe3c1952e5d1c379da8549fabe3939aa7ed18330145f7fec870",
     "mod-src/toast-override.css": "fadd09755c3c04d9d32a2859bf11a9b569724a3128fd42e20fbf1ee157b22480",
-    "tools/build_mod.py": "86a996a983900703762d681c87bf2c5bff4a0b0f35b8adc2b6ee3715a0986274",
+    "tools/build_mod.py": "ae92823281d2800edd7dbb6d48095b275e2b99ebedbae91acdc975e3cbe58b8c",
     "mod-src/THIRD-PARTY-LICENSE.txt": "1778e3780f31e105eb15a095fd2caac11dea70daf53e5b2b5c7b5200de2264d1",
     "mod-src/identity-data.js": "cddfa1dc469f0335932921885c5591d73df5e18b78df13486d4c9c689547302c",
     "mod-src/locale.js": "d9468f727b6c62de07ca5f5828abc8e10a0345533bd5d5ec4dd2a20653f23960",
@@ -4937,5 +4937,5 @@
   },
   "game_build": "6821",
   "catalog_expected_sha256": "dece7b1f348b5717cec0f7ef8502a80a4cea6f23a64e90553cf4e4dc0ac56110",
-  "expected_vpk_sha256": "e0187f5f056c1f4786bd18da7f54e49e923d42ce8ab8a9bcaa42bd843a45d47c"
+  "expected_vpk_sha256": "8583f08a94a667df33a3ff0d37907f409e18f499cc9de042e6e5f8b1e110c414"
 }

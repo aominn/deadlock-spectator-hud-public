@@ -66,6 +66,7 @@ def main():
  ap=argparse.ArgumentParser(description=__doc__)
  for name in ['base-bundle','native-manager','asset-reader','output','version']:ap.add_argument('--'+name,required=True)
  ap.add_argument('--asset-template');ap.add_argument('--verify-game');ap.add_argument('--runtime-dir')
+ ap.add_argument('--image-tag',help='Published Git tag with the README images (defaults to the package version)')
  q=ap.parse_args();root=Path(__file__).resolve().parents[1];verify_notices(root);sys.path.insert(0,str(root/'engine'));from manager_core import Manager,safe,member;from asset_prepare import verify_tree;from asset_install import PROFILE
  base=safe(q.base_bundle);m=Manager(Path(q.output).parent/'.build-check-home',base,busy=lambda:[]).verify();lock=json.loads((root/'tools/runtime-lock.json').read_text(encoding='utf-8'))
  runtime=safe(q.runtime_dir) if q.runtime_dir else base/'runtime'
@@ -116,7 +117,8 @@ def main():
  for n in ['README.md','README.en.md','README.txt','LICENSE','THIRD_PARTY_NOTICES.txt']:
   if n in ('README.md','README.en.md'):
    # Runtime ZIPs omit documentation photographs; retain usable versioned links.
-   image_url='https://raw.githubusercontent.com/aominn/deadlock-spectator-hud-public/v'+q.version+'/docs/images/'
+   image_tag=q.image_tag or 'v'+q.version
+   image_url='https://raw.githubusercontent.com/aominn/deadlock-spectator-hud-public/'+image_tag+'/docs/images/'
    content=(root/n).read_text(encoding='utf-8').replace('](docs/images/',']('+image_url).replace('src="docs/images/','src="'+image_url)
    (package/n).write_text(content,encoding='utf-8',newline='\n')
   else:shutil.copy2(root/n,package/n)

@@ -4,15 +4,15 @@ An unofficial Deadlock spectator HUD for tournament broadcasts and replay analys
 
 [日本語](README.md) · Windows 10/11 x64
 
-This combines a MOD that changes the in-game display with a companion manager. **Use it for spectating and replays. Before regular play, exit the game and select Restore normal mode.** It is not developed or approved by Valve.
+This combines a MOD that changes the in-game display with a companion manager. **Use it for spectating and replays. Before regular play, exit the game and select Restore normal mode.**
 
 [Setup](#first-setup) · [Tournament setup](#show-team-names-logos-and-bans) · [On-screen drawing](#draw-on-the-screen) · [Restore and update](#restore-normal-mode-and-update) · [Coverage](docs/STATUS.txt)
 
-**Download the runnable ZIP from [GitHub Releases](https://github.com/aominn/deadlock-spectator-hud-public/releases).** This guide covers version 0.7.10.
+**Download the Windows ZIP from the [latest GitHub Release](https://github.com/aominn/deadlock-spectator-hud-public/releases/latest).** This guide covers version 0.7.11.
 
-![Actual 0.7.10 replay showing the tournament header, hero roster, notifications and minimap](docs/images/spectator-overview-0.7.10-ja.jpg)
+![A 0.7.11 replay showing the hero roster, Rift capture result, and minimap](docs/images/rejuvenator-rift-full-0.7.11-en.jpg)
 
-*These are actual game and manager screenshots, shown in Japanese. Close-ups preserve portrait or location context. See [photo provenance](docs/images/README.txt).*
+*These screenshots were captured in Deadlock and the manager. The tournament header, Damage Dealt, Soul Lead, drawing, replay bar, minimap timers, and manager examples show 0.7.10. [Screenshot details](docs/images/README.txt)*
 
 ## HUD changes
 
@@ -64,11 +64,11 @@ Separate from brief effect notifications, the HUD marks the Urn carrier above th
 
 ### Rejuvenator eligibility
 
-A **yellow icon below a hero's economy area** marks that hero's Rejuvenator eligibility. The team's remaining uses appear as a count such as “×3” **below that team's total net worth** at the top of the screen.
+A yellow icon below a hero’s total souls / wallet readout marks that hero’s Rejuvenator eligibility. Below each team’s net worth, each yellow icon represents one remaining charge. The countdown underneath shows how long the charges can still be used.
 
-![Rejuvenator count of ×3 beneath the blue team's total net worth in a replay](docs/images/rejuvenator-team-blue-0.7.10-ja.jpg)
+The Unstable Rift capture meter sits below the Rejuvenator display. Both the remaining charges and their countdown stay visible during the capture-complete animation.
 
-![Rejuvenator count of ×3 beneath the amber team's total net worth in a replay](docs/images/rejuvenator-team-amber-0.7.10-ja.jpg)
+![The blue team has three Rejuvenator charges and 2:03 left, with the Rift capture result underneath](docs/images/rejuvenator-rift-0.7.11-en.jpg)
 
 ### Lane-grouped building HP
 
@@ -123,7 +123,7 @@ Open **Settings → Teams & tournament** before launching the game. **Left team*
 
 Use **Choose bans** to manually select up to six heroes banned by each team. Save to show their icons above that team's roster in spectating and replays. Selections carry over to the next match. Use **Clear bans** for each side and save before setting up the next match. Teams with no selections have no BAN row.
 
-In **Teams & tournament** before launch, select BO3 or BO5 and enter each side’s wins to show the series score in the center of the full-width tournament header. The full-width header, match clock, and team net worth stay in the same positions with the series score turned off.
+In **Teams & tournament** before launch, select BO3 or BO5 and enter each side’s wins to show the series format and each side’s wins in the center of the full-width tournament header. The full-width header, match clock, and team net worth stay in the same positions with the series score turned off.
 
 The strip above the minimap shows Mid Boss on the left and Bridge Buff on the right. The Mid Boss countdown continues after a Rejuvenator pickup if the HUD has received the timer. A dash appears when the time is unavailable.
 
@@ -179,7 +179,7 @@ If a game update breaks the display, restore normal mode and wait for a compatib
 
 ## Display languages
 
-The manager and drawing toolbar follow the **Windows display language**. Additional in-game text follows the **Deadlock language**. Each uses Japanese for Japanese and English otherwise. The photos here are Japanese.
+The manager and drawing toolbar follow the **Windows display language**. Additional in-game text follows the **Deadlock language**. Each displays Japanese when the corresponding language is set to Japanese, and English otherwise.
 
 ## Problems and contact
 

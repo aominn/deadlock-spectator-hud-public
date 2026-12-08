@@ -1,8 +1,13 @@
 Documentation photographs
 
-The READMEs use real game and manager screenshots. The overview, tournament header, Rejuvenator counts, minimap timers, statistics, drawing, hidden replay controls and manager use HUD 0.7.10. The smaller feature examples use HUD 0.6.0, game build 6839, with the Japanese UI at 1920x1080. They were captured on 2026-11-01 in replays 128579313 and 128582896.
+The READMEs use real game and manager screenshots. The current overview and the Rejuvenator and Rift examples show the verified 0.7.11 HUD layout. The tournament header, minimap timers, statistics, drawing, hidden replay controls and manager examples show HUD 0.7.10. The smaller feature examples use HUD 0.6.0, game build 6839, with the Japanese UI at 1920x1080. They were captured on 2026-11-01 in replays 128579313 and 128582896.
 
 Editing is limited to continuous crops, proportional resizing, JPEG encoding and letterboxing for the overview. Game values, names, icons and drawn strokes are not synthesized, inpainted or repositioned. Drawing shapes in the demonstration are actual pen/arrow output from the tool, not added editorial annotations. Cursor pixels are outside selected crops.
+
+0.7.11 screenshots
+
+- rejuvenator-rift-full-0.7.11-ja.jpg and rejuvenator-rift-0.7.11-ja.jpg: Japanese replay 148757294 at 26:00, Deadlock build 6897. The original 3840x2160 frame was resized for the overview and cropped symmetrically around the match clock for the detail.
+- rejuvenator-rift-full-0.7.11-en.jpg and rejuvenator-rift-0.7.11-en.jpg: the same replay, match time, and HUD layout in English, from the 1920x1080 capture. The crop preserves the central clock, both teams' net worth, adjacent portraits, the three yellow charges, the countdown, and the capture result. No marks were added to the captures.
 
 0.7.10 screenshots
 Captured on 2026-11-20 on Deadlock build 6864 with the Japanese UI and a 1920x1080 borderless replay. TEAM AMBER and TEAM BLUE are example display names entered in the manager. The game screens are from replay 138426226, except the amber-team Rejuvenator close-up, which uses replay 124885053.

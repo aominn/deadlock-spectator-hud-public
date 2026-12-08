@@ -39,10 +39,21 @@
 
 /* Compact status row; preserve88px portrait art and notification typography. */
 .spec_mode CitadelHudTopBarPlayer .UltimateStatus {width: 20px; height: 20px;}
-/* Team badges and the 72px score bars share centers 44px to either side. */
-.spec_mode #RejuvenatorCharges {width: 142px; margin-right: 0px;}
-.spec_mode #RejuvenatorCharges #RejuvenatorFriendly, .spec_mode #RejuvenatorCharges #RejuvenatorEnemy {width: 54px;}
-.spec_mode #RejuvenatorCharges #RejuvenatorTimer {width: 34px;}
+/* Anchor the team icons under the score bars, including when the central timer is hidden. */
+.spec_mode #RejuvenatorCharges {width: 142px; margin-right: 0px; flow-children: none;}
+.spec_mode #RejuvenatorCharges #RejuvenatorFriendly {width: 54px; horizontal-align: left;}
+.spec_mode #RejuvenatorCharges #RejuvenatorEnemy {width: 54px; horizontal-align: right;}
+.spec_mode #RejuvenatorCharges #RejuvenatorTimer {width: 34px; horizontal-align: center;}
+.spec_mode #RejuvenatorCharges .rejuvIcon {width: 52px; height: 30px; margin-bottom: 18px;}
+.spec_mode #RejuvenatorCharges .rejuvTimerLabel {
+    width: 100%;
+    height: 16px;
+    margin-bottom: 0px;
+    padding: 0px;
+    font-size: 12px;
+    opacity: 1;
+    text-overflow: shrink;
+}
 
 /* Compact clock padding, preserving native14px time metrics and vertical padding; no automatic font shrink. */
 .spec_mode .GameClock {padding: 5px 4px;}
@@ -96,3 +107,8 @@
 .spec_mode .SpecTournamentHeaderActive #RejuvenatorCharges,
 .spec_mode.SpecTournamentHeaderActive .KillsAndAbilityPointsContainer,
 .spec_mode .SpecTournamentHeaderActive .KillsAndAbilityPointsContainer { transform: translateY(32px); }
+
+/* Position the Rift meter's parent so the native capture animation can scale the child independently. */
+.spec_mode #SpecRiftMeterAnchor { transform: translateY(20px); }
+.spec_mode.SpecTournamentHeaderActive #SpecRiftMeterAnchor,
+.spec_mode .SpecTournamentHeaderActive #SpecRiftMeterAnchor { transform: translateY(52px); }
